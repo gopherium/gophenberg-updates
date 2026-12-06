@@ -1,9 +1,59 @@
 {
   "schema": 1,
   "channel": "stable",
-  "serial": 1794088161,
-  "expires": "2027-02-05T21:49:21Z",
+  "serial": 1796576352,
+  "expires": "2027-03-06T16:59:12Z",
   "offers": [
+    {
+      "rollout": 100,
+      "auto": false,
+      "withdrawn": false,
+      "minimum_version": "0.21.0",
+      "postgresql": 15,
+      "kits": [
+        "0.9.0",
+        "0.10.0",
+        "0.11.0",
+        "0.12.0",
+        "0.13.0",
+        "0.14.0",
+        "0.15.0",
+        "0.15.1",
+        "0.16.0"
+      ],
+      "notes": "https://github.com/gopherium/gophenberg/releases/tag/v0.21.0",
+      "release": {
+        "version": "0.21.0",
+        "artifacts": {
+          "package": [
+            {
+              "id": "darwin-arm64",
+              "platform": "darwin/arm64",
+              "content-type": "application/gzip",
+              "url": "https://github.com/gopherium/gophenberg/releases/download/v0.21.0/gophenberg_0.21.0_darwin_arm64.tar.gz",
+              "checksum": "sha256:a444fd0b01e4e69b343f1ce630a0ed85403e9d0e8aa3e8ecf6e6d03b93cb9de5",
+              "signature": "e0mpp7zg600CFKn9L4O_YlOYUiqQSlCz0L9-IJNimkv219cFAJ2WCqNtKnyQuIZhdzSdRjQwwhDk6e0_QWItAQ"
+            },
+            {
+              "id": "linux-amd64",
+              "platform": "linux/amd64",
+              "content-type": "application/gzip",
+              "url": "https://github.com/gopherium/gophenberg/releases/download/v0.21.0/gophenberg_0.21.0_linux_amd64.tar.gz",
+              "checksum": "sha256:a3315d5255713c20a636383592fc962cd21284ba34186bab9dfc9af85b3366b2",
+              "signature": "ariv1SXCueLGhamvr4OHmW8vJnFgcOh1nB2Mg6elFHx8OHO7WS-QVU9uXpLVPxzYJLq4FhoPE07NOxNAgtLACw"
+            },
+            {
+              "id": "linux-arm64",
+              "platform": "linux/arm64",
+              "content-type": "application/gzip",
+              "url": "https://github.com/gopherium/gophenberg/releases/download/v0.21.0/gophenberg_0.21.0_linux_arm64.tar.gz",
+              "checksum": "sha256:214288d415cfa7dc822d703685524b1c8c37a534e9f4ac45f9c2857b25998c2b",
+              "signature": "KYEV-5GAhDybxNZfTwihptx_UJVI2PYUfX1gXtMPJYyiHZD00OAYsFDyQWLga1x7SrZ74puIrtmA7BKqxiK7Dw"
+            }
+          ]
+        }
+      }
+    },
     {
       "rollout": 100,
       "auto": false,
