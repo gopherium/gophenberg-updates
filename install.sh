@@ -1,9 +1,9 @@
 #!/bin/sh
 set -eu
 
-version=0.20.1
-sha256_amd64=4f9a66caf398e1ede4630a23114176802e28d52a1479d2c32246dd75fbb16af6
-sha256_arm64=f7651efe87ebb6e567649ac3f24d9246f7700a502138c29eae286c9c58ed1540
+version=0.21.0
+sha256_amd64=a3315d5255713c20a636383592fc962cd21284ba34186bab9dfc9af85b3366b2
+sha256_arm64=214288d415cfa7dc822d703685524b1c8c37a534e9f4ac45f9c2857b25998c2b
 downloads=https://github.com/gopherium/gophenberg/releases/download
 protocols='=https'
 stall_seconds=60
@@ -144,7 +144,7 @@ main() {
 	[ "$#" = "$arguments_given" ] || stop "this copy of install.sh was cut off, so nothing was installed"
 	PATH="$PATH:/usr/sbin:/sbin"
 	[ "$(id -u)" = "$root_id" ] || stop "run it as root, such as with" \
-		"curl -fsSL https://updates.gophenberg.org/install.sh | sudo sh -s -- --domain example.com"
+		"sudo sh -c 'curl -fsSL https://updates.gophenberg.org/install.sh | sh -s -- --domain example.com'"
 	[ "$version" != unstamped ] || stop "this copy of install.sh names no release," \
 		"so run it from https://updates.gophenberg.org/install.sh"
 	refuse_archive "$@"
